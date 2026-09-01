@@ -43,6 +43,7 @@
     { config, lib, ... }:
     {
       imports = with self.homeModules; [
+        anyrun
         gnome-keyring
         gtklock
         kdeconnect
