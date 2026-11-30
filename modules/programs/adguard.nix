@@ -60,8 +60,9 @@
         services.adguardhome = {
           enable = true;
           allowDHCP = false;
-          port = self.lib.services.adguardhome;
+
           settings = {
+            http.address = "0.0.0.0:${toString self.lib.services.adguardhome}";
             dns.bind_hosts = [ config.tilde.privateInterface ];
             dns.upstream_dns = cfg.nameservers;
 
@@ -77,7 +78,7 @@
           };
         };
 
-        systemd.services.adguardhome = self.lib.nixos.waitForTilde config // {
+        systemd.services.adguardhome = {
           # Needs to bind to UDP and TCP port 53:
           serviceConfig = removeAttrs self.lib.hardening.serviceConfig [
             "AmbientCapabilities"

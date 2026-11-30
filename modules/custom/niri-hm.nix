@@ -4,7 +4,7 @@
     { pkgs, ... }:
     { config, lib, ... }:
     let
-      cfg = config.wayland.windowManager.niri;
+      cfg = config.tilde.wayland.windowManager.niri;
       toKDL = lib.hm.generators.toKDL { };
 
       # Convert an attribute set to KDL and return the corresponding
@@ -110,7 +110,7 @@
         self.inputs.niri-autoselect-portal.homeManagerModules.default
       ];
 
-      options.wayland.windowManager.niri = {
+      options.tilde.wayland.windowManager.niri = {
         enable = lib.mkEnableOption "Niri wayland compositor";
 
         package = lib.mkOption {

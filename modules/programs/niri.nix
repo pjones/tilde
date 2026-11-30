@@ -12,7 +12,7 @@
       ];
 
       config = {
-        wayland.windowManager.niri = {
+        tilde.wayland.windowManager.niri = {
           enable = true;
           extraPackages = [ ];
 

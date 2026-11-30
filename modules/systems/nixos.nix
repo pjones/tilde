@@ -49,6 +49,8 @@
 
         # Ensure sudo is not available (must use run0):
         security.sudo.enable = false;
+
+        security.run0.enable = true;
         security.run0.enableSudoAlias = true;
 
         # Basic firewall settings:

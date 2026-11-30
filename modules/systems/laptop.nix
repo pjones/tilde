@@ -37,7 +37,7 @@
 
         # Useful services:
         hardware.acpilight.enable = true;
-        services.thermald.enable = pkgs.stdenv.isx86_64;
+        services.thermald.enable = pkgs.stdenv.hostPlatform.isx86_64;
         services.upower.enable = true;
       };
     }

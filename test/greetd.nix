@@ -21,9 +21,11 @@ pkgs.testers.nixosTest {
         machine.wait_for_unit("multi-user.target")
 
     with subtest("Console login"):
+        machine.wait_until_tty_matches("1", "login: ")
         machine.send_chars("${user.name}")
         machine.send_key("ret")
-        machine.send_chars("password")
+        machine.wait_until_tty_matches("1", "Password: ")
+        machine.send_chars("${user.password}")
         machine.send_key("ret")
 
     with subtest("Wait for compositor to start"):

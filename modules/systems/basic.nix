@@ -48,7 +48,7 @@
           yt-dlp # Command-line tool to download videos from YouTube.com and other sites (youtube-dl fork)
           zip # Compressor/archiver for creating and modifying zipfiles
         ]
-        ++ lib.optionals pkgs.stdenv.isLinux (
+        ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux (
           with pkgs;
           [
             cryptsetup # LUKS for dm-crypt

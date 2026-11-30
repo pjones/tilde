@@ -146,7 +146,7 @@
             wtype # xdotool type for wayland
             xournalpp # Xournal++ is a handwriting Notetaking software with PDF annotation support
           ]
-          ++ lib.optionals (pkgs.stdenv.isx86_64 || pkgs.stdenv.isAarch64) (
+          ++ lib.optionals (pkgs.stdenv.hostPlatform.isx86_64 || pkgs.stdenv.hostPlatform.isAarch64) (
             with pkgs;
             [
               # Doesn't work in amr7l.
@@ -155,7 +155,7 @@
           )
           # ++
           # # Packages that don't build on aarch64:
-          # lib.optionals pkgs.stdenv.isx86_64 (
+          # lib.optionals pkgs.stdenv.hostPlatform.isx86_64 (
           #   with pkgs;
           #   [
           #     # NOTE: makemkv is currently offline:

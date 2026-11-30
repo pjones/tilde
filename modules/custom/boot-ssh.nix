@@ -89,7 +89,6 @@
           };
 
           systemd = {
-            enable = true;
             users.root.shell = "/bin/systemd-tty-ask-password-agent";
             services.sshd.preStart = "/bin/chmod 0600 ${hostKey.initrdPath}";
 
