@@ -15,8 +15,7 @@
     sops-nix.url = "github:Mic92/sops-nix";
     sops-nix.inputs.nixpkgs.follows = "nixpkgs";
 
-    # FIXME: home-manager.url = "github:nix-community/home-manager/release-26.05";
-    home-manager.url = "github:nix-community/home-manager/master";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     nix-on-droid.url = "github:nix-community/nix-on-droid/release-24.05";
