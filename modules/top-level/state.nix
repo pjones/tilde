@@ -1,7 +1,7 @@
 { ... }:
 {
   flake.lib.state = {
-    # stateVersion for NixOS, home-manager, nix-on-droid, etc.
+    # stateVersion for NixOS, home-manager, etc.
     version = "25.11";
   };
 }
