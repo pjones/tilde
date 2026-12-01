@@ -37,7 +37,6 @@
       mpvWithOverrides = pkgs.mpv.override {
         scripts = with pkgs.mpvScripts; [
           mpris
-          sponsorblock
         ];
       };
     in
