@@ -1,5 +1,5 @@
 configuration {
-  modes: "workspace:@out@/bin/rofi-desktop.sh,window,drun,pass:@out@/bin/rofi-pass.sh";
+  modes: "workspace:@out@/bin/rofi-desktop.sh,window,drun";
 
   drun-show-actions: true;
   matching: "normal";
@@ -11,23 +11,19 @@ configuration {
   kb-mode-next: "Control+i";
 
   drun {
-    display-name: " ";
     fallback-icon: "application-x-executable";
+    display-name: "bin";
     parse-user:   true;
     parse-system: true;
   }
 
   window {
-    display-name: " ";
+    display-name: "win";
     hide-active-window: true;
   }
 
   workspace {
-    display-name: "󰍹 ";
-  }
-
-  pass {
-    display-name: " ";
+    display-name: "desk";
   }
 }
 

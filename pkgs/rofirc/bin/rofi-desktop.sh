@@ -36,7 +36,25 @@ function rename_workspace() {
 }
 
 ################################################################################
-if [ $# -eq 0 ]; then
+if [ $# -ge 1 ]; then
+  case "${ROFI_INFO:-switch}" in
+  rename)
+    coproc rename_workspace >/dev/null 2>&1
+    ;;
+
+  unname)
+    superkey-workspace.sh -r ""
+    ;;
+
+  *)
+    if [ "${ROFI_RETV:-0}" -eq 10 ]; then
+      superkey-workspace.sh -m "$1"
+    else
+      superkey-workspace.sh -S "$1"
+    fi
+    ;;
+  esac
+elif [ $# -eq 0 ]; then
   # Rofi wants a list of desktops:
   echo -en "\0use-hot-keys\x1ftrue\n"
 
@@ -49,22 +67,4 @@ if [ $# -eq 0 ]; then
 
   echo -en "Rename Workspace\0icon\x1fnetwork-workgroup\x1finfo\x1frename\n"
   echo -en "Unname Workspace\0icon\x1fnetwork-workgroup\x1finfo\x1funname\n"
-else
-  case "${ROFI_INFO:-}" in
-  rename)
-    coproc rename_workspace >/dev/null 2>&1
-    ;;
-
-  unname)
-    superkey-workspace.sh -r ""
-    ;;
-
-  *)
-    if [ "$ROFI_RETV" -eq 10 ]; then
-      superkey-workspace.sh -m "$1"
-    else
-      superkey-workspace.sh -S "$1"
-    fi
-    ;;
-  esac
 fi

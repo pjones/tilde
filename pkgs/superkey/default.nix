@@ -9,6 +9,7 @@
   gnugrep,
   jq,
   netcat,
+  niri,
   openssh,
   procps,
 }:
@@ -22,6 +23,7 @@ let
     gnugrep
     jq
     netcat
+    niri
     openssh
     procps
   ];
