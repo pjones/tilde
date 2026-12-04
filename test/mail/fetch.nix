@@ -74,6 +74,8 @@ pkgs.testers.nixosTest {
         machine.wait_for_unit("fetchmail-example.service")
 
     with subtest("Run test script"):
-        machine.succeed("${testPackage}/bin/fetchmail-test-script")
+        machine.wait_for_open_port(993)
+        machine.wait_until_succeeds("pgrep -x fetchmail")
+        machine.wait_until_succeeds("fetchmail-test-script")
   '';
 }
