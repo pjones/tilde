@@ -22,8 +22,8 @@ case "$(superkey-workspace.sh -n)" in
 *[Ss]ocial)
   open_desktop_items \
     discord \
+    matrix \
     google-voice \
-    slack \
     whatsapp
   ;;
 
