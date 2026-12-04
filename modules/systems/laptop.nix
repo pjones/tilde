@@ -33,6 +33,7 @@
           HandleLidSwitch = "suspend-then-hibernate";
           HandleLidSwitchDocked = "suspend-then-hibernate";
           HandleLidSwitchExternalPower = "suspend-then-hibernate";
+          SleepOperation = "suspend-then-hibernate";
         };
 
         # Useful services:
