@@ -141,7 +141,6 @@
             serverAliases = host.aliases;
             adminAddr = cfg.adminEmail;
             documentRoot = docRoot;
-            logFormat = cfg.logFormat;
             forceSSL = true;
             enableACME = host.name == cfg.defaultHost;
             useACMEHost = if host.name == cfg.defaultHost then null else cfg.defaultHost;
@@ -296,9 +295,11 @@
         # Basic Apache configuration for the host.
         services.httpd = {
           enable = true;
+          enablePHP = lib.mkForce false;
+          enablePerl = lib.mkForce false;
           adminAddr = cfg.adminEmail;
           logFormat = cfg.logFormat;
-          logPerVirtualHost = true;
+          logPerVirtualHost = false;
           extraModules = [ "deflate" ];
           virtualHosts = builtins.listToAttrs (map toApacheVHost sortedHosts);
         };
@@ -346,10 +347,7 @@
             ])
             // {
               # Allow write access to these directories:
-              BindPaths = [
-                "/var/log/httpd"
-              ];
-
+              BindPaths = [ config.services.httpd.logDir ];
               BindReadOnlyPaths = webDirs;
             };
         };

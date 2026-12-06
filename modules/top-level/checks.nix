@@ -23,6 +23,7 @@
           mail-home = test ../../test/mail/home.nix;
           mail-imap = test ../../test/mail/imap.nix;
           prometheus = test ../../test/prometheus.nix;
+          reaction = test ../../test/reaction.nix;
           wireguard = test ../../test/wireguard.nix;
 
           # niri = test ../../test/niri.nix;

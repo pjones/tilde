@@ -1,5 +1,17 @@
 {
   "nodes": {
+    "aibotlist": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-cbybww9sgJAgK+iBdiC6X8c/IIDJtAVqbJsYqiy990w=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/ai-robots-txt/ai.robots.txt/refs/heads/main/robots.json"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/ai-robots-txt/ai.robots.txt/refs/heads/main/robots.json"
+      }
+    },
     "backup-scripts": {
       "inputs": {
         "nixpkgs": [
@@ -1191,6 +1203,7 @@
     },
     "root": {
       "inputs": {
+        "aibotlist": "aibotlist",
         "backup-scripts": "backup-scripts",
         "bashrc": "bashrc",
         "disko": "disko",

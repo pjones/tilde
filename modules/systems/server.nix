@@ -14,6 +14,10 @@
       cfg = config.tilde.server;
     in
     {
+      imports = [
+        self.nixosModules.reaction
+      ];
+
       options.tilde.server = with lib; {
         openssh.groups = mkOption {
           type = types.listOf types.str;
