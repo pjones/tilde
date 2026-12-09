@@ -51,7 +51,7 @@
           settings = {
             "Host webmaster.jonesbunch.com" = {
               User = "webmaster";
-              IdentityFile = "${cfg.keysDir}/webmaster.id_ed25519";
+              IdentityFile = "${cfg.keysDir}/webmaster.id_ecdsa521";
             };
 
             "Host *" = {
@@ -69,8 +69,8 @@
               TCPKeepAlive = "no";
 
               IdentityFile = [
-                "${cfg.keysDir}/%l.id_ed25519"
-                "${cfg.keysDir}/deploy.id_ed25519"
+                "${cfg.keysDir}/%l.id_ecdsa521"
+                "${cfg.keysDir}/deploy.id_ecdsa521"
               ];
             };
           };
