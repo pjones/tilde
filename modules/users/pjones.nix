@@ -7,8 +7,6 @@
       cfg = config.tilde;
 
       sshPubKeys = [
-        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEXyxuLeosIPaFgV8M3JJlhk1vF/KTfNMnVrCtqH/aq0 sid"
-        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKwxYPy97lzfVcrkLQ5gm1L7AhrvfUbXYbqiiP4tqNn4 falken"
         "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAEJrDqrMPZ35FBeYmjWKMXRZofetQMWc8DvqrI52UGlkI1G9c/LHpOwza+9gdLAfwH3ZxG+M4vQimcO36H/Le0WVADLTlxinWhR6ToibAT7swLDkqYaZFsm+W/IpSPin1/Hco6QWWvmhJXW79IwM2N4oIyQJSdzTB+wLJl0JxCpR03ZRQ== falken"
         "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBACdkRvBjIGsxtNNDvzLJoara8qliM7dheCgAKLaE7qk9c/IXxoS8mHyP8ofTxKGIR7THUdoLbtOo3j+nKmaGgaFiAAeu/62IRYPA6BX/liYkPaIlHhc7Tq8YuhwqAQB1uy1Jx/7ltwUX8s09KDCP8qyk6sXuCZmir9YN+6O9mTf//DJkA== sid"
       ];

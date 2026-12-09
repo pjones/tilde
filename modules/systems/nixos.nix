@@ -87,19 +87,14 @@
 
           hostKeys = [
             {
-              # FIXME: remove this after migrating to ECDSA:
-              path = "/etc/ssh/ssh_host_ed25519_key";
-              type = "ed25519";
+              bits = 521;
+              path = "/etc/ssh/ssh_host_ecdsa_521_key";
+              type = "ecdsa";
             }
             {
               bits = 4096;
               path = "/etc/ssh/ssh_host_rsa_key";
               type = "rsa";
-            }
-            {
-              bits = 521;
-              path = "/etc/ssh/ssh_host_ecdsa_521_key";
-              type = "ecdsa";
             }
           ];
         };
