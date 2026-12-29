@@ -48,7 +48,6 @@ function make_primary() {
 
   if [ "$name" = "eDP-1" ]; then
     # This monitor is too small, so remove some details:
-    wayle config set modules.niri-workspaces.label-strategy index
     wayle config set modules.niri-workspaces.monitor-specific true
   else
     # Ensure a normal bar:
