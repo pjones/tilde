@@ -58,6 +58,8 @@
           inherit tildeInstallScripts;
         };
 
+        anyrun = inputs.anyrun.packages.${system}.anyrun-with-all-plugins;
+
         encryption-utils = inputs.encryption-utils.packages.${system}.encryption-utils;
 
         # Firefox CSS Hacks:

@@ -1,0 +1,82 @@
+@define-color accent #5599d2;
+@define-color current #f003ef;
+@define-color bg-color #161616;
+@define-color fg-color #eeeeee;
+@define-color desc-color #cccccc;
+
+window {
+  font-family: "Atkinson Hyperlegible";
+  background: transparent;
+}
+
+box.main {
+  padding: 0.5em;
+  margin: 1em;
+  border-radius: 10px;
+  border: 2px solid @accent;
+  background-color: @bg-color;
+  box-shadow: 0 0 5px black;
+}
+
+
+text {
+  font-size: 20px;
+  min-height: 1.5em;
+  padding: 0.5em;
+  border-radius: 5px;
+  color: @fg-color;
+}
+
+.matches {
+  background-color: rgba(0, 0, 0, 0);
+  border-radius: 10px;
+}
+
+box.plugin:first-child {
+  margin-top: 5px;
+}
+
+box.plugin:last-child {
+  margin-bottom: 5px;
+}
+
+box.plugin.info {
+  min-width: 200px;
+}
+
+list.plugin {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+label.match {
+  color: @fg-color;
+}
+
+label.match.description {
+  font-size: 10px;
+  color: @desc-color;
+}
+
+label.plugin.info {
+  font-size: 14px;
+  color: @fg-color;
+}
+
+.match {
+  background: transparent;
+}
+
+.match:selected {
+  border-left: 2px solid @current;
+  animation: fade 0.1s linear;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}

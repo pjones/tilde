@@ -14,7 +14,6 @@
     },
     "anyrun": {
       "inputs": {
-        "anyrun-provider": "anyrun-provider",
         "flake-parts": "flake-parts",
         "nixpkgs": [
           "nixpkgs"
@@ -22,38 +21,17 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798500953,
-        "narHash": "sha256-V0BsjycwHjsGpMor8wO+1+JuJuAe0h4xxdz7HoNe38k=",
+        "lastModified": 1798741641,
+        "narHash": "sha256-VfTY399cSfrIM0Ee2WlNMebHU1IEZOv3o3klWIiU90M=",
         "owner": "pjones",
         "repo": "anyrun",
-        "rev": "aff526e8187f61b527d1269e2f9e0a69dbd7a668",
+        "rev": "a45bd0ee528c828487188cb271a5196b09394f1e",
         "type": "github"
       },
       "original": {
         "owner": "pjones",
-        "ref": "pjones/niri-ws",
+        "ref": "pjones/trunk",
         "repo": "anyrun",
-        "type": "github"
-      }
-    },
-    "anyrun-provider": {
-      "inputs": {
-        "nixpkgs": [
-          "anyrun",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1764705714,
-        "narHash": "sha256-4rN2vWicM6Pn6eTo3Nu7IB5isbkc9u4arNMnY2+S8iM=",
-        "owner": "anyrun-org",
-        "repo": "anyrun-provider",
-        "rev": "88a786e6029733a4c02c2c6b1024f65029b0b9cf",
-        "type": "github"
-      },
-      "original": {
-        "owner": "anyrun-org",
-        "repo": "anyrun-provider",
         "type": "github"
       }
     },

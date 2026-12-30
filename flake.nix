@@ -59,7 +59,7 @@
     zshrc.inputs.nixpkgs.follows = "nixpkgs";
 
     # Anyrun launcher.
-    anyrun.url = "github:pjones/anyrun/pjones/niri-ws";
+    anyrun.url = "github:pjones/anyrun/pjones/trunk";
     anyrun.inputs.nixpkgs.follows = "nixpkgs";
 
     # For packages I'm building directly:
